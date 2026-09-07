@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="title desc">
+<title id="title">Sanitized CI/CD pipeline visualization</title>
+<desc id="desc">Illustrative pipeline from commit through quality gates to post-deploy validation.</desc>
+<rect width="1400" height="520" fill="#f8fafc"/>
+<text x="60" y="70" fill="#0f172a" font-family="Arial, sans-serif" font-size="34" font-weight="700">CI/CD Quality Pipeline — Sanitized</text>
+<text x="60" y="105" fill="#64748b" font-family="Arial, sans-serif" font-size="18">Representative flow used to explain release safety without exposing private implementation.</text>
+<g font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+<rect x="60" y="190" width="150" height="90" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><text x="135" y="225" fill="#0f172a" font-weight="700">Commit</text><text x="135" y="252" fill="#64748b">change enters CI</text>
+<rect x="245" y="190" width="170" height="90" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><text x="330" y="225" fill="#0f172a" font-weight="700">Fast checks</text><text x="330" y="252" fill="#64748b">unit + static</text>
+<rect x="450" y="190" width="180" height="90" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><text x="540" y="225" fill="#0f172a" font-weight="700">Risk contracts</text><text x="540" y="252" fill="#64748b">P0 / P1 gates</text>
+<rect x="665" y="190" width="170" height="90" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><text x="750" y="225" fill="#0f172a" font-weight="700">Browser QA</text><text x="750" y="252" fill="#64748b">E2E + a11y</text>
+<rect x="870" y="190" width="170" height="90" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><text x="955" y="225" fill="#0f172a" font-weight="700">Approved build</text><text x="955" y="252" fill="#64748b">frozen artifact</text>
+<rect x="1075" y="190" width="130" height="90" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><text x="1140" y="225" fill="#0f172a" font-weight="700">Deploy</text><text x="1140" y="252" fill="#64748b">production</text>
+<rect x="1240" y="190" width="120" height="90" rx="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><text x="1300" y="225" fill="#0f172a" font-weight="700">Verify</text><text x="1300" y="252" fill="#64748b">post-deploy</text>
+</g>
+<g stroke="#475569" stroke-width="3" fill="none">
+<path d="M210 235 H245"/><path d="M415 235 H450"/><path d="M630 235 H665"/><path d="M835 235 H870"/><path d="M1040 235 H1075"/><path d="M1205 235 H1240"/>
+</g>
+<g fill="#475569"><polygon points="245,235 233,228 233,242"/><polygon points="450,235 438,228 438,242"/><polygon points="665,235 653,228 653,242"/><polygon points="870,235 858,228 858,242"/><polygon points="1075,235 1063,228 1063,242"/><polygon points="1240,235 1228,228 1228,242"/></g>
+<rect x="60" y="345" width="1300" height="100" rx="18" fill="#e2e8f0"/>
+<text x="90" y="385" fill="#0f172a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Release principle</text>
+<text x="90" y="420" fill="#334155" font-family="Arial, sans-serif" font-size="18">Cheap checks fail early → critical contracts block release → the tested artifact is preserved → production is verified independently.</text>
+</svg>
