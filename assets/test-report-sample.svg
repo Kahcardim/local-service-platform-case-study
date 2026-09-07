@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+<title id="title">Sanitized regression report sample</title>
+<desc id="desc">Illustrative QA regression report showing critical, high and medium priority checks.</desc>
+<rect width="1200" height="680" fill="#0f172a"/>
+<rect x="40" y="40" width="1120" height="600" rx="20" fill="#111827" stroke="#334155"/>
+<text x="80" y="95" fill="#f8fafc" font-family="Arial, sans-serif" font-size="34" font-weight="700">Regression Gate — Sanitized Sample</text>
+<text x="80" y="130" fill="#94a3b8" font-family="Arial, sans-serif" font-size="18">Illustrative evidence • no production identifiers or private metrics</text>
+<rect x="80" y="170" width="310" height="100" rx="14" fill="#172033"/>
+<text x="105" y="205" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="16">P0 contracts</text>
+<text x="105" y="247" fill="#f8fafc" font-family="Arial, sans-serif" font-size="38" font-weight="700">8 / 8</text>
+<text x="260" y="247" fill="#86efac" font-family="Arial, sans-serif" font-size="18">PASS</text>
+<rect x="445" y="170" width="310" height="100" rx="14" fill="#172033"/>
+<text x="470" y="205" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="16">P1 contracts</text>
+<text x="470" y="247" fill="#f8fafc" font-family="Arial, sans-serif" font-size="38" font-weight="700">14 / 14</text>
+<text x="650" y="247" fill="#86efac" font-family="Arial, sans-serif" font-size="18">PASS</text>
+<rect x="810" y="170" width="310" height="100" rx="14" fill="#172033"/>
+<text x="835" y="205" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="16">Release decision</text>
+<text x="835" y="247" fill="#86efac" font-family="Arial, sans-serif" font-size="34" font-weight="700">APPROVED</text>
+<text x="80" y="325" fill="#f8fafc" font-family="Arial, sans-serif" font-size="22" font-weight="700">Representative checks</text>
+<g font-family="Arial, sans-serif" font-size="18">
+<text x="95" y="375" fill="#86efac">✓</text><text x="130" y="375" fill="#e2e8f0">REG-001 — primary action remains usable</text><text x="950" y="375" fill="#fca5a5">P0</text>
+<text x="95" y="420" fill="#86efac">✓</text><text x="130" y="420" fill="#e2e8f0">REG-002 — invalid submission is blocked</text><text x="950" y="420" fill="#fca5a5">P0</text>
+<text x="95" y="465" fill="#86efac">✓</text><text x="130" y="465" fill="#e2e8f0">REG-006 — external dependency preserves fallback</text><text x="950" y="465" fill="#fde68a">P1</text>
+<text x="95" y="510" fill="#86efac">✓</text><text x="130" y="510" fill="#e2e8f0">REG-007 — mobile viewport preserves critical flow</text><text x="950" y="510" fill="#fde68a">P1</text>
+<text x="95" y="555" fill="#86efac">✓</text><text x="130" y="555" fill="#e2e8f0">REG-008 — published revision matches approved build</text><text x="950" y="555" fill="#fca5a5">P0</text>
+</g>
+<text x="80" y="610" fill="#64748b" font-family="Arial, sans-serif" font-size="15">Sample visualization created for portfolio purposes. Values are illustrative.</text>
+</svg>
