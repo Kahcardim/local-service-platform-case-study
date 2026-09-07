@@ -16,6 +16,24 @@ Construí e evoluí uma plataforma de aquisição e atendimento para um negócio
 | Produto | requisitos, critérios de aceite, priorização por risco e prevenção de reincidência |
 | SEO | indexabilidade, metadata, conteúdo por intenção e acompanhamento por dados |
 
+## Evidências visuais
+
+> As imagens abaixo são **reproduções sanitizadas para portfólio**. Elas demonstram processo e leitura técnica sem publicar screenshots, métricas ou identificadores privados da aplicação real.
+
+### Regression gate
+
+![Sanitized regression report](assets/test-report-sample.svg)
+
+### CI/CD quality pipeline
+
+![Sanitized CI/CD pipeline](assets/pipeline-evidence.svg)
+
+### Performance / accessibility audit
+
+![Sanitized Lighthouse-style audit](assets/lighthouse-sample.svg)
+
+➡️ [Ver a documentação das evidências](docs/EVIDENCE.md)
+
 ## O problema
 
 Um produto local já publicado precisava crescer sem transformar cada alteração em risco para conversão, contato, agendamento, SEO ou experiência mobile. A dificuldade não era apenas corrigir bugs: era impedir que requisitos já aprovados fossem perdidos em mudanças futuras.
@@ -177,6 +195,13 @@ Otimização      ███████░░░
 ## Stack
 
 `QA` · `Risk-based Testing` · `Regression Testing` · `Playwright` · `axe-core` · `Lighthouse` · `React` · `JavaScript` · `Vite` · `HTML/CSS` · `Git` · `GitHub Actions` · `CI/CD` · `SEO técnico` · `Acessibilidade` · `Responsive Testing`
+
+## Documentação técnica pública
+
+- [Estratégia de QA](docs/QA-STRATEGY.md)
+- [Matriz de testes](docs/TEST-MATRIX.md)
+- [Incident → Regression](docs/INCIDENT-TO-REGRESSION.md)
+- [Evidências visuais](docs/EVIDENCE.md)
 
 ## O que este case demonstra
 
