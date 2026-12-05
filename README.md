@@ -229,3 +229,27 @@ Posso explicar tecnicamente, sem revelar informações proprietárias:
 Este repositório **não contém** código-fonte de produção, histórico privado, domínio do cliente, marca, credenciais, identificadores externos, regras operacionais detalhadas, dados de clientes, configuração de integrações, métricas privadas exatas ou estratégia competitiva.
 
 Copyright © 2026 Kauan Cardim. Todos os direitos reservados.
+
+## Competências, ferramentas e uso de IA
+
+Revisão documental: **05/12/2026**. Base técnica inspecionada: `ec5d5b94a06a2f1fe0aa00a0db843747adc84fb4`.
+
+| Dimensão | Participação / evidência |
+| --- | --- |
+| Ferramentas e conhecimentos aplicados | Documentação de engenharia, estratégia de QA por risco, critérios de aceite, matriz de testes e apresentação sanitizada de evidências. |
+| Kauan Cardim (Haze) | Curadoria do case, seleção de competências, contextualização do problema e responsabilidade pela veracidade das afirmações. |
+| IA como assistente de desenvolvimento | Assistência à estruturação e redação técnica do material. Exemplos e imagens sanitizados são demonstrações; não equivalem a execuções reais da aplicação. |
+
+### Rastreabilidade técnica
+
+- [`docs/EVIDENCE.md`](docs/EVIDENCE.md)
+- [`docs/QA-STRATEGY.md`](docs/QA-STRATEGY.md)
+- [`docs/TEST-MATRIX.md`](docs/TEST-MATRIX.md)
+
+### Evidência e limites da avaliação
+
+Repositório documental: exemplos e matriz não são uma suíte executada aqui. Não foi localizada execução GitHub Actions.
+
+Esta revisão conferiu documentação, estrutura e configurações; não reexecutou o produto nem atribui percentual humano/IA, horas de trabalho ou domínio autônomo de todas as bibliotecas. Autoria por arquivo, prompts, modelos e versões usados em cada sessão histórica não estão integralmente registrados. Uso de uma ferramenta com assistência não equivale a certificação nela.
+
+**IMPLEMENTADO** requer código identificável; **TESTADO** requer execução identificada; **APROVADO** e **HOMOLOGADO** exigem aceite humano explícito para o escopo correspondente. CI verde não substitui esses aceites.
